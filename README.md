@@ -1,4 +1,4 @@
-# 👋 你好，我是wangyilei | 个人开发者
+# 👋 你好，我是Wang Yilei | 个人开发者
 
 **🌐 语言 / Language：**
 [🇨🇳 中文](https://github.com/yileidev/yileidev/blob/main/README.md) ｜
